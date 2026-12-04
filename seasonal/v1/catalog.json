@@ -854,6 +854,488 @@
           ]
         }
       ]
+    },
+    {
+      "number": 8,
+      "name": "地平线假日",
+      "englishName": "Horizon Holidays",
+      "coverSha256": "90b203b40cf2b9bdaa751790ae8ec3fa44e291dad098dd3a92dd2a5d4e716499",
+      "shared": [
+        {
+          "activityId": "reward-60",
+          "type": "Series Reward",
+          "name": "60 分奖励",
+          "englishName": "60 PTS Reward",
+          "reward": "1993 马自达 TRMNL Racing RX-7",
+          "englishReward": "1993 Mazda TRMNL Racing RX-7",
+          "rewardKind": "car",
+          "threshold": 60,
+          "requirement": "累计本系列 60 分。",
+          "sourceRequirement": "Reach 60 points in this series."
+        },
+        {
+          "activityId": "reward-120",
+          "type": "Series Reward",
+          "name": "120 分奖励",
+          "englishName": "120 PTS Reward",
+          "reward": "1993 保时捷 911 Turbo S Leichtbau",
+          "englishReward": "1993 Porsche 911 Turbo S Leichtbau",
+          "rewardKind": "car",
+          "threshold": 120,
+          "requirement": "累计本系列 120 分。",
+          "sourceRequirement": "Reach 120 points in this series."
+        },
+        {
+          "activityId": "monthly-rivals-yukimi",
+          "type": "Monthly Rivals",
+          "name": "雪见环道赛",
+          "englishName": "Yukimi Circuit",
+          "reward": "超级抽奖",
+          "englishReward": "Super Wheelspin",
+          "rewardKind": "wheel",
+          "points": 4,
+          "requirement": "驾驶指定的 1971 达特桑 #46 V-Sport 1600 WTAC 跑出一圈干净圈。",
+          "sourceRequirement": "Set a clean lap in the provided 1971 Datsun #46 V-Sport 1600 WTAC.",
+          "raceType": "公路",
+          "routes": [
+            "雪见环道赛"
+          ],
+          "englishRoutes": [
+            "Yukimi Circuit"
+          ]
+        }
+      ],
+      "seasons": [
+        {
+          "start": "2026-12-03T22:30:00+08:00",
+          "end": "2026-12-10T22:30:00+08:00",
+          "events": [
+            {
+              "activityId": "reward-15",
+              "type": "Season Reward",
+              "name": "15 分奖励",
+              "englishName": "15 PTS Reward",
+              "reward": "1971 达特桑 #46 V-Sport 1600 WTAC",
+              "englishReward": "1971 Datsun #46 V-Sport 1600 WTAC",
+              "rewardKind": "car",
+              "threshold": 15,
+              "requirement": "累计本季 15 分。",
+              "sourceRequirement": "Reach 15 points in this season."
+            },
+            {
+              "activityId": "reward-30",
+              "type": "Season Reward",
+              "name": "30 分奖励",
+              "englishName": "30 PTS Reward",
+              "reward": "1984 德·托马索 Pantera GT5",
+              "englishReward": "1984 De Tomaso Pantera GT5",
+              "rewardKind": "car",
+              "threshold": 30,
+              "requirement": "累计本季 30 分。",
+              "sourceRequirement": "Reach 30 points in this season."
+            },
+            {
+              "activityId": "weekly-corrado",
+              "type": "Weekly Challenge",
+              "name": "Corrado 大冒险",
+              "englishName": "Corrado Adventure",
+              "points": 5,
+              "reward": "150,000 CR",
+              "englishReward": "150,000 CR",
+              "rewardKind": "cr",
+              "requirement": "拥有并驾驶 1995 大众 Corrado VR6。",
+              "sourceRequirement": "Own and drive the 1995 Volkswagen Corrado VR6. / Spend 20,000 CR on upgrades for that car. / Earn five Speed Trap stars in the Corrado. / Drive it from the Shimanoyama Day Trip sign-up to the Festival Site within two minutes.",
+              "chapters": [
+                "拥有并驾驶 1995 大众 Corrado VR6。",
+                "花费 20,000 CR 升级这辆 Corrado VR6。",
+                "驾驶该车在测速照相累计获得 5 星。",
+                "驾驶该车，从霜山一日游签到点出发，在 2 分钟内抵达嘉年华会场。"
+              ],
+              "englishChapters": [
+                "Own and drive the 1995 Volkswagen Corrado VR6.",
+                "Spend 20,000 CR on upgrades for that car.",
+                "Earn five Speed Trap stars in the Corrado.",
+                "Drive it from the Shimanoyama Day Trip sign-up to the Festival Site within two minutes."
+              ]
+            },
+            {
+              "activityId": "daily-1",
+              "type": "Daily Challenge",
+              "name": "破坏技术",
+              "englishName": "Wreckage Skills",
+              "points": 1,
+              "reward": "20,000 CR",
+              "englishReward": "20,000 CR",
+              "rewardKind": "cr",
+              "requirement": "达成 3 次破坏技术。",
+              "sourceRequirement": "Perform three Wreckage Skills."
+            },
+            {
+              "activityId": "daily-2",
+              "type": "Daily Challenge",
+              "name": "改装车",
+              "englishName": "Aftermarket Car",
+              "points": 1,
+              "reward": "20,000 CR",
+              "englishReward": "20,000 CR",
+              "rewardKind": "cr",
+              "requirement": "购买 1 辆改装车。",
+              "sourceRequirement": "Buy one Aftermarket Car."
+            },
+            {
+              "activityId": "daily-3",
+              "type": "Daily Challenge",
+              "name": "计时赛",
+              "englishName": "Time Attack",
+              "points": 1,
+              "reward": "20,000 CR",
+              "englishReward": "20,000 CR",
+              "rewardKind": "cr",
+              "requirement": "在任意计时赛赛道完成 1 圈。",
+              "sourceRequirement": "Finish one lap on any Time Attack circuit."
+            },
+            {
+              "activityId": "daily-4",
+              "type": "Daily Challenge",
+              "name": "直线加速聚会",
+              "englishName": "Drag Meet",
+              "points": 1,
+              "reward": "20,000 CR",
+              "englishReward": "20,000 CR",
+              "rewardKind": "cr",
+              "requirement": "在任意直线加速聚会完成 1 次跑赛。",
+              "sourceRequirement": "Finish a run in any Drag Meet."
+            },
+            {
+              "activityId": "daily-5",
+              "type": "Daily Challenge",
+              "name": "漂移区域",
+              "englishName": "Drift Zone",
+              "points": 1,
+              "reward": "20,000 CR",
+              "englishReward": "20,000 CR",
+              "rewardKind": "cr",
+              "requirement": "在漂移区域获得至少 1 星。",
+              "sourceRequirement": "Earn at least one star at a Drift Zone."
+            },
+            {
+              "activityId": "daily-6",
+              "type": "Daily Challenge",
+              "name": "泥地赛",
+              "englishName": "Dirt Race",
+              "points": 1,
+              "reward": "20,000 CR",
+              "englishReward": "20,000 CR",
+              "rewardKind": "cr",
+              "requirement": "完成 1 场泥地赛。",
+              "sourceRequirement": "Finish one Dirt Race."
+            },
+            {
+              "activityId": "daily-7",
+              "type": "Daily Challenge",
+              "name": "劲敌",
+              "englishName": "Rivals",
+              "points": 1,
+              "reward": "20,000 CR",
+              "englishReward": "20,000 CR",
+              "rewardKind": "cr",
+              "requirement": "击败 1 辆劲敌幽灵车。",
+              "sourceRequirement": "Defeat a Rivals ghost."
+            },
+            {
+              "activityId": "photo-opel-sights",
+              "type": "Photo Challenge",
+              "name": "#欧宝观光",
+              "englishName": "#OpelSights",
+              "points": 2,
+              "reward": "里面有什么？",
+              "englishReward": "What's Inside",
+              "rewardKind": "emote",
+              "requirement": "在奈良井宿拍摄 1984 欧宝 Manta 400。",
+              "sourceRequirement": "Photograph the 1984 Opel Manta 400 in Narai-Juku."
+            },
+            {
+              "activityId": "treasure-shimanoyama",
+              "type": "Treasure Hunt",
+              "name": "霜山区",
+              "englishName": "Shimanoyama Region",
+              "points": 3,
+              "reward": "100,000 CR",
+              "englishReward": "100,000 CR",
+              "rewardKind": "cr",
+              "requirement": "跟随照片线索寻找霜山区的宝箱。",
+              "sourceRequirement": "Use the photo clue to locate the treasure in Shimanoyama."
+            },
+            {
+              "activityId": "eventlab-tokyo-tower",
+              "type": "EventLab",
+              "name": "接管东京塔",
+              "englishName": "Tokyo Tower Takeover",
+              "points": 5,
+              "reward": "冬装连衣裙",
+              "englishReward": "Winter Dress",
+              "rewardKind": "shirt",
+              "restriction": "个性本土车 · 不限 PI 等级",
+              "englishRestriction": "Eclectic Domestics, any PI class",
+              "requirement": "驾驶任意等级的个性本土车，完成 GT Deny 的蓝图。 分享代码 210 885 952。",
+              "sourceRequirement": "Finish GT Deny's blueprint using an Eclectic Domestics car of any PI class. Share code 210 885 952.",
+              "raceType": "公路"
+            },
+            {
+              "activityId": "champ-super-hatchy",
+              "type": "Championship",
+              "name": "超级小钢炮",
+              "englishName": "It's Super Hatchy!",
+              "points": 5,
+              "reward": "讴歌 Integra",
+              "englishReward": "Acura Integra",
+              "rewardKind": "car",
+              "requirement": "超高性能掀背车 · B 600",
+              "sourceRequirement": "Super Hot Hatch, B 600",
+              "restriction": "超高性能掀背车 · B 600",
+              "englishRestriction": "Super Hot Hatch, B 600",
+              "raceType": "街头",
+              "routes": [
+                "嘉年华追逐赛",
+                "霜山冲锋赛",
+                "河流下坡赛"
+              ],
+              "englishRoutes": [
+                "Festival Chase",
+                "Shimanoyama Charge",
+                "River Descent"
+              ]
+            },
+            {
+              "activityId": "champ-playing-fir-real",
+              "type": "Championship",
+              "name": "杉林认真赛",
+              "englishName": "Playing Fir Real",
+              "points": 5,
+              "reward": "2010 宝马 M3 GTS",
+              "englishReward": "2010 BMW M3 GTS",
+              "rewardKind": "car",
+              "requirement": "赛道玩具 · S1 800",
+              "sourceRequirement": "Track Toys, S1 800",
+              "restriction": "赛道玩具 · S1 800",
+              "englishRestriction": "Track Toys, S1 800",
+              "raceType": "公路",
+              "routes": [
+                "雪见环道赛",
+                "霜山冲刺赛",
+                "奈良井宿环道赛"
+              ],
+              "englishRoutes": [
+                "Yukimi Circuit",
+                "Shimanoyama Sprint",
+                "Narai-Juku Circuit"
+              ]
+            },
+            {
+              "activityId": "trial-sleighing-it",
+              "type": "Horizon Life - The Trial",
+              "name": "雪橇也能飞",
+              "englishName": "Sleighing It!",
+              "points": 10,
+              "reward": "1984 欧宝 Manta 400",
+              "englishReward": "1984 Opel Manta 400",
+              "rewardKind": "car",
+              "requirement": "现代拉力赛车 · B 600",
+              "sourceRequirement": "Modern Rally, B 600",
+              "restriction": "现代拉力赛车 · B 600",
+              "englishRestriction": "Modern Rally, B 600",
+              "raceType": "泥地",
+              "routes": [
+                "鲷鱼烧攀爬赛",
+                "樱花园径道赛",
+                "地平线体育场攀爬赛"
+              ],
+              "englishRoutes": [
+                "Taiyaki Scramble",
+                "Cherry Field Trail",
+                "Horizon Stadium Scramble"
+              ]
+            },
+            {
+              "activityId": "stunt-party-mini-games",
+              "type": "Horizon Stunt Party",
+              "name": "迷你游戏",
+              "englishName": "Mini Games",
+              "points": 3,
+              "reward": "传统狐狸面具",
+              "englishReward": "Traditional Fox Mask",
+              "rewardKind": "shirt",
+              "requirement": "完成任意一场地平线特技派对。",
+              "sourceRequirement": "Complete any Horizon Stunt Party."
+            },
+            {
+              "activityId": "time-attack-yukimi",
+              "type": "Horizon Life - Time Attack",
+              "name": "雪见计时赛",
+              "englishName": "Yukimi Time Attack",
+              "points": 3,
+              "reward": "抽奖",
+              "englishReward": "Wheelspin",
+              "rewardKind": "wheel",
+              "restriction": "极限赛道玩具 · S2 900",
+              "englishRestriction": "Extreme Track Toys, S2 900",
+              "target": "01:00.000",
+              "requirement": "单圈用时不超过 1:00.000。",
+              "sourceRequirement": "Set a lap of 1:00.000 or faster."
+            },
+            {
+              "activityId": "drift-attack-yukimi",
+              "type": "Horizon Life - Drift Attack",
+              "name": "雪见漂移冲分赛",
+              "englishName": "Yukimi Drift Attack",
+              "points": 3,
+              "reward": "抽奖",
+              "englishReward": "Wheelspin",
+              "rewardKind": "wheel",
+              "restriction": "漂移赛车 · S1 800",
+              "englishRestriction": "Drift Cars, S1 800",
+              "target": "120,000 points",
+              "requirement": "漂移得分达到 120,000。",
+              "sourceRequirement": "Score at least 120,000 drift points."
+            },
+            {
+              "activityId": "danger-stadium-jump",
+              "type": "PR Stunt - Danger Sign",
+              "name": "体育场飞坡",
+              "englishName": "Stadium Jump",
+              "points": 2,
+              "reward": "抽奖",
+              "englishReward": "Wheelspin",
+              "rewardKind": "wheel",
+              "restriction": "无限制越野车 · A 700",
+              "englishRestriction": "Unlimited Offroad, A 700",
+              "target": "853.0 feet",
+              "requirement": "跳跃距离达到 853.0 英尺（约 260.0 米）。",
+              "sourceRequirement": "Jump at least 853.0 feet."
+            },
+            {
+              "activityId": "speed-trap-lake-view",
+              "type": "PR Stunt - Speed Trap",
+              "name": "湖景",
+              "englishName": "Lake View",
+              "points": 2,
+              "reward": "抽奖",
+              "englishReward": "Wheelspin",
+              "rewardKind": "wheel",
+              "restriction": "无限制越野车 · A 700",
+              "englishRestriction": "Unlimited Offroad, A 700",
+              "target": "85.0 mph",
+              "requirement": "通过测速点时达到 85.0 mph（约 136.8 km/h）。",
+              "sourceRequirement": "Reach 85.0 mph at the Speed Trap."
+            },
+            {
+              "activityId": "speed-zone-farmland-curve",
+              "type": "PR Stunt - Speed Zone",
+              "name": "农田弯道",
+              "englishName": "Farmland Curve",
+              "points": 2,
+              "reward": "抽奖",
+              "englishReward": "Wheelspin",
+              "rewardKind": "wheel",
+              "restriction": "无限制越野车 · A 700",
+              "englishRestriction": "Unlimited Offroad, A 700",
+              "target": "80.0 mph",
+              "requirement": "区间平均车速达到 80.0 mph（约 128.7 km/h）。",
+              "sourceRequirement": "Average at least 80.0 mph in the Speed Zone."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-10T22:30:00+08:00",
+          "end": "2026-12-17T22:30:00+08:00",
+          "events": [
+            {
+              "activityId": "reward-15",
+              "type": "Season Reward",
+              "name": "15 分奖励",
+              "englishName": "15 PTS Reward",
+              "reward": "2011 福特 F-150 SVT Raptor",
+              "englishReward": "2011 Ford F-150 SVT Raptor",
+              "rewardKind": "car",
+              "threshold": 15,
+              "requirement": "累计本季 15 分。",
+              "sourceRequirement": "Reach 15 points in this season."
+            },
+            {
+              "activityId": "reward-30",
+              "type": "Season Reward",
+              "name": "30 分奖励",
+              "englishName": "30 PTS Reward",
+              "reward": "2017 梅赛德斯-AMG GT R",
+              "englishReward": "2017 Mercedes-AMG GT R",
+              "rewardKind": "car",
+              "threshold": 30,
+              "requirement": "累计本季 30 分。",
+              "sourceRequirement": "Reach 30 points in this season."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-17T22:30:00+08:00",
+          "end": "2026-12-24T22:30:00+08:00",
+          "events": [
+            {
+              "activityId": "reward-15",
+              "type": "Season Reward",
+              "name": "15 分奖励",
+              "englishName": "15 PTS Reward",
+              "reward": "2025 丰田 4Runner TRD Pro",
+              "englishReward": "2025 Toyota 4Runner TRD Pro",
+              "rewardKind": "car",
+              "threshold": 15,
+              "requirement": "累计本季 15 分。",
+              "sourceRequirement": "Reach 15 points in this season."
+            },
+            {
+              "activityId": "reward-30",
+              "type": "Season Reward",
+              "name": "30 分奖励",
+              "englishName": "30 PTS Reward",
+              "reward": "1982 蓝旗亚 037 Stradale",
+              "englishReward": "1982 Lancia 037 Stradale",
+              "rewardKind": "car",
+              "threshold": 30,
+              "requirement": "累计本季 30 分。",
+              "sourceRequirement": "Reach 30 points in this season."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-24T22:30:00+08:00",
+          "end": "2026-12-31T22:30:00+08:00",
+          "events": [
+            {
+              "activityId": "reward-15",
+              "type": "Season Reward",
+              "name": "15 分奖励",
+              "englishName": "15 PTS Reward",
+              "reward": "1989 保时捷 #65 Rothsport Racing 911「Desert Flyer」",
+              "englishReward": "1989 Porsche #65 Rothsport Racing 911 'Desert Flyer'",
+              "rewardKind": "car",
+              "threshold": 15,
+              "requirement": "累计本季 15 分。",
+              "sourceRequirement": "Reach 15 points in this season."
+            },
+            {
+              "activityId": "reward-30",
+              "type": "Season Reward",
+              "name": "30 分奖励",
+              "englishName": "30 PTS Reward",
+              "reward": "1988 兰博基尼 Countach LP5000 QV",
+              "englishReward": "1988 Lamborghini Countach LP5000 QV",
+              "rewardKind": "car",
+              "threshold": 30,
+              "requirement": "累计本季 30 分。",
+              "sourceRequirement": "Reach 30 points in this season."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
