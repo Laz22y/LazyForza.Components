@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.03.1",
-  "trackCount": 89,
-  "bytes": 6051911,
-  "sha256": "5077CC389AEFE71962D2C40B1A1A1D950D5B9FA1B734A23D0067F65F1F01BFD7"
+  "worldId": "fh6-japan",
+  "version": "2027.01.01.1",
+  "trackCount": 90,
+  "bytes": 6562004,
+  "sha256": "F46E59913FBB09B084E0252AC34F46726F126BCC2A3EDBEDB2FD0F4964663D52"
 }
